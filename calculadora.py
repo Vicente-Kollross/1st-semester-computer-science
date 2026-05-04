@@ -6,14 +6,6 @@
 #- **Sistema de Histórico:** Armazena todas as operações realizadas durante a sessão.
 #- **Tratamento de Erros:** Verificação para divisão por zero e operações inválidas.
 
-## Tecnologias Utilizadas
-# - **Python 3**
-# - Conceitos aplicados:
-#  - Laços de repetição (`while`, `for`)
- # - Estruturas condicionais (`if`, `elif`, `else`)
- # - Funções (`def`)
- # - Listas para armazenamento de dados
-
 ## Como usar
 #1. Execute o arquivo `calculadora.py`.
 #2. Escolha entre iniciar uma nova conta ou usar o resultado anterior.
