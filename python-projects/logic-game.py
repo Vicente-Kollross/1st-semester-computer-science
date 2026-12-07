@@ -1,6 +1,4 @@
 # JOGO DO EMPREENDEDOR
-#link do FLUXOGRAMA         https://excalidraw.com/#json=WlKvrQcPhrdaLnVGsV1PJ,uJF-Gq3cAz3c31pDzN-rmA
-#grupo7 Vicente, Joao Dib, Gustavo Vilela, Vitor Bonfim, João Zupeli
 
 dinheiro = 10000
 felicidade = 50
