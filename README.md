@@ -20,7 +20,7 @@ A collection of exercises and small projects completed during my first semester 
 Make sure Python 3 is installed, then run a file from the repository root:
 
 ```bash
-python "python-projects/calculadora.py"
+python "python-projects/calculator.py"
 ```
 
 ## Academic archive
